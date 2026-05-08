@@ -1,0 +1,7 @@
+# Web框架
+flask>=2.0.0
+
+# 图片处理核心库
+pillow>=9.0.0          # PIL图片操作
+opencv-python>=4.5.0   # OpenCV图像识别与分割
+numpy>=1.21.0          # 数值计算与数组处理
