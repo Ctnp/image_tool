@@ -451,6 +451,6 @@ def save_image():
 
 # ==================== 启动 ====================
 if __name__ == '__main__':
-    print("图片拼合工具启动：http://127.0.0.1:8081")
-    threading.Timer(1, lambda: webbrowser.open('http://127.0.0.1:8081')).start()
-    app.run(host='127.0.0.1', port=8081, debug=False, use_reloader=False)
+    print("图片拼合工具启动：http://0.0.0.0:10000")
+    threading.Timer(1, lambda: webbrowser.open('http://0.0.0.0:10000')).start()
+    app.run(host='0.0.0.0', port=10000, debug=False, use_reloader=False)
